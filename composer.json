@@ -1,0 +1,40 @@
+{
+  "name": "ngsoft/ds",
+  "description": "JS Map/Set DataStructure implementation for PHP",
+  "version": "1.0.0",
+  "keywords": [
+    "Map",
+    "Set",
+    "DataStructure"
+  ],
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Aymeric Anger",
+      "role": "Developer",
+      "homepage": "https://github.com/ngsoft"
+    }
+  ],
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "optimize-autoloader": true,
+    "sort-packages": true,
+    "process-timeout": 0,
+    "platform-check": false
+  },
+  "autoload": {
+    "psr-4": {
+      "DataStructure\\": "src/"
+    }
+  },
+  "scripts": {},
+  "suggest": {},
+  "provide": {},
+  "require": {
+    "php": ">=8.2"
+  },
+  "require-dev": {
+    "symfony/var-dumper": "*"
+  }
+}
